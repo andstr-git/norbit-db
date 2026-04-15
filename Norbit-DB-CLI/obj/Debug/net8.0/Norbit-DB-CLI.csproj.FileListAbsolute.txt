@@ -1,0 +1,14 @@
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\bin\Debug\net8.0\Norbit-DB-CLI.exe
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\bin\Debug\net8.0\Norbit-DB-CLI.deps.json
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\bin\Debug\net8.0\Norbit-DB-CLI.runtimeconfig.json
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\bin\Debug\net8.0\Norbit-DB-CLI.dll
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\bin\Debug\net8.0\Norbit-DB-CLI.pdb
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\obj\Debug\net8.0\Norbit-DB-CLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\obj\Debug\net8.0\Norbit-DB-CLI.AssemblyInfoInputs.cache
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\obj\Debug\net8.0\Norbit-DB-CLI.AssemblyInfo.cs
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\obj\Debug\net8.0\Norbit-DB-CLI.csproj.CoreCompileInputs.cache
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\obj\Debug\net8.0\Norbit-DB-CLI.dll
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\obj\Debug\net8.0\refint\Norbit-DB-CLI.dll
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\obj\Debug\net8.0\Norbit-DB-CLI.pdb
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\obj\Debug\net8.0\Norbit-DB-CLI.genruntimeconfig.cache
+C:\Users\Андрей\source\repos\Norbit-DB-CLI\obj\Debug\net8.0\ref\Norbit-DB-CLI.dll
